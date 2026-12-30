@@ -34,6 +34,9 @@ export function PorchLayout({ children }: { children: ReactNode }) {
 
       <footer className="border-t border-border px-5 py-6 text-center text-sm text-muted-foreground">
         Not medical advice. For wellness and reflection only. Crisis? Call/text 988.
+        <Link to="/admin" className="mt-2 block underline">
+          Administrator
+        </Link>
       </footer>
     </div>
   );
